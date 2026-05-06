@@ -1,0 +1,38 @@
+ERD HOTEL 
+
+
+HOTEL
+-------------------------
+PK  Hotel_Id
+      Hotel_Name
+FK  Type_Id
+
+
+TYPE
+-------------------------
+PK  Type_Id
+    Type_Name
+
+
+ROOM
+-------------------------
+PK  Room_Id
+    Floor
+FK  Hotel_Id
+FK  Category_Id
+
+
+CATEGORY
+-------------------------
+PK  Category_Id
+    Category_Name
+    Price
+    Beds_numbers
+
+
+EMPLOYEE
+-------------------------
+PK  Employee_Id
+    Employee_Name
+    Employee_Speciality
+FK  Hotel_Id
